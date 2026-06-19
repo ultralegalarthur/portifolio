@@ -1,0 +1,373 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    font-family: sans-serif;
+    width: 100%;
+    overflow-x: hidden;
+    background-color: #1e1e26;
+    color: #f1f5f9;
+    font-size: 19px;
+}
+
+.cabecalho{
+    background-color: #14141b;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+}
+
+.menu{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.links{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    gap: 20px;
+    font-size: 19px;
+}
+
+.links li {
+    position: relative;
+    padding: 10px;
+    cursor: pointer;
+    color: #cbd5e1;
+}
+
+.btnAvaliacao{
+    background-color: #00f0ff;
+    color: #14141b;
+    font-weight: bold;
+    border: none;
+    border-radius: 50px ;
+    width: 130px ;
+    height: 35px;
+    font-size: 16px;
+}
+
+
+.banner{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #2c2c3b;
+    width: 100%;
+    padding: 40px 0px;
+    box-sizing: border-box;
+}
+
+.cachorroBanner{
+    width: 100%;
+    max-width: 800px;
+    display: flex;
+    justify-content: center;
+    padding: 0 20px;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+}
+
+.cachorroBanner img{
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 4px;
+}
+
+.tituloBanner{
+    color: #00f0ff;
+    font-size: 46px;
+    margin: 15px 0 5px 0;
+    text-align: center;
+}
+
+.subTituloBanner{
+    font-weight: normal;
+    font-family: "Dubai Light", sans-serif;
+    font-size: 24px;
+    margin: 0 0 20px 0;
+    text-align: center;
+    color: #e2e8f0;
+}
+
+.btnBanner{
+    background-color: #00f0ff;
+    color: #14141b;
+    border: none;
+    border-radius: 50px;
+    width: 260px;
+    height: 40px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+.bemVindo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px;
+    gap: 40px;
+}
+
+.fundoTexto1,
+.fundoTexto2{
+    width: 50%;
+    font-size: 19px;
+    color: #cbd5e1;
+}
+
+.fundoTexto1 h4,
+.fundoTexto2 h4{
+    color: #00f0ff;
+    font-size: 24px;
+}
+
+
+.beneficios{
+    background-color: #2c2c3b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 40px 0;
+}
+
+.fundoBeneficios{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    gap: 40px;
+}
+
+
+.beneficio1,
+.beneficio2,
+.beneficio3{
+    text-align: center;
+    width: 420px;
+    padding: 25px;
+    box-sizing: border-box;
+}
+
+
+.beneficio1 p,
+.beneficio2 p,
+.beneficio3 p,
+.beneficio1 strong,
+.beneficio2 strong,
+.beneficio3 strong {
+    color: #00f0ff;
+    font-size: 22px;
+    margin: 10px 0;
+}
+
+
+.beneficio1 img,
+.beneficio2 img,
+.beneficio3 img{
+    border-radius: 0px;
+    width: 100%;
+    max-width: 380px;
+    height: auto;
+    display: block;
+    margin: 0 auto 15px auto;
+}
+
+
+.beneficio1 a,
+.beneficio2 a,
+.beneficio3 a {
+    color: #00f0ff;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.beneficio1 a:hover,
+.beneficio2 a:hover,
+.beneficio3 a:hover {
+    text-decoration: underline;
+}
+
+.tituloBeneficios{
+    color: #00f0ff;
+    font-size: 44px;
+}
+
+
+#habilidades .fundoBeneficios {
+    flex-wrap: wrap;
+}
+
+#habilidades .beneficio1,
+#habilidades .beneficio2,
+#habilidades .beneficio3,
+#habilidades .beneficio4,
+#habilidades .beneficio5,
+#habilidades .beneficio6 {
+    width: 160px;
+}
+
+#habilidades .beneficio1 p,
+#habilidades .beneficio2 p,
+#habilidades .beneficio3 p,
+#habilidades .beneficio4 p,
+#habilidades .beneficio5 p,
+#habilidades .beneficio6 p {
+    color: #cbd5e1;
+    font-size: 18px;
+}
+
+#habilidades .beneficio1 img,
+#habilidades .beneficio2 img,
+#habilidades .beneficio3 img,
+#habilidades .beneficio4 img,
+#habilidades .beneficio5 img,
+#habilidades .beneficio6 img {
+    max-width: 130px;
+}
+
+
+.formulario{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 40px 0;
+    background-color: #1e1e26;
+}
+
+.formulario h2 {
+    font-size: 38px;
+    color: #00f0ff;
+}
+
+.fundoFormulario{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+}
+
+.fundoImgCachorro img {
+    width: 250px;
+}
+
+.avaliacao{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.fundoAvaliacao{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+}
+
+.avaliacao input{
+    width: 320px;
+    height: 45px;
+    border-radius: 15px;
+    border: 1px solid #444;
+    background-color: #14141b;
+    color: #fff;
+    box-shadow: 2px 3px 2px #14141b;
+    margin-bottom: 10px;
+    padding: 0 10px;
+    font-size: 16px;
+}
+
+.bntFormAvaliacao{
+    background-color: #00f0ff;
+    color: #14141b;
+    font-weight: bold;
+    border: none;
+    border-radius: 50px;
+    width: 220px;
+    height: 35px;
+    font-size: 17px;
+    margin-top: 20px;
+}
+
+
+.rodape{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #14141b;
+    padding: 20px 0;
+    width: 100%;
+}
+
+.logoZap{
+    height: 80px;
+    position:fixed;
+    bottom: 10px;
+    right: 10px;
+}
+
+
+.submenu {
+    display: none;
+    position: absolute;
+    list-style: none;
+    background-color: #14141b;
+    border: 1px solid #444;
+    padding: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+    border-radius: 5px;
+    z-index: 10;
+}
+
+.submenu li a {
+    text-decoration: none;
+    color: #cbd5e1;
+    display: block;
+    padding: 5px 10px;
+}
+
+nav ul li:hover .submenu{
+    display: block;
+}
+
+.submenu li a:hover{
+    background-color: #00f0ff;
+    color: #14141b;
+    border-radius: 5px;
+}
+
+
+@media (max-width: 768px){
+    .cabecalho,
+    .links,
+    .bemVindo,
+    .fundoBeneficios,
+    .fundoFormulario{
+        flex-direction: column;
+    }
+
+    .fundoTexto1,
+    .fundoTexto2,
+    .fundoAvaliacao {
+        width: 100%;
+        text-align: center;
+    }
+
+    .fundoAvaliacao{
+        justify-content: center;
+        gap: 20px;
+    }
+}
